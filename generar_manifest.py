@@ -1,7 +1,7 @@
 """Lee las carpetas archivos/Amanecer y archivos/Opal y escribe manifest.json."""
 import json, os
 res = {}
-for marca in ("Amanecer", "Opal"):
+for marca in ("Amanecer", "Opal", "DECO"):
     ruta = os.path.join("archivos", marca)
     res[marca] = sorted(f for f in os.listdir(ruta)
                         if not f.startswith(".") and f.upper() != "LEEME.TXT"
